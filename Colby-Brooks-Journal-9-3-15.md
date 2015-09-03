@@ -1,0 +1,1 @@
+I expect that it will be required to do the steps given, the McMaster's 5 steps. This will help us with our programs and overall skill when it comes to writing programs, plus it is a start to a healthy habit.
