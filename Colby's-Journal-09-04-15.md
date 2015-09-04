@@ -1,0 +1,1 @@
+I'm not quite sure what kind of arithmetic art I would make because I am still not 100% aware of what is available to make. Once I figure more out about I guess that I would like to make colorful and intricate designs.
