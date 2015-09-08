@@ -1,0 +1,2 @@
+What is version control and why will we use it?
+ -Is something that keeps track and organizes files for you. This is good because it increases the ease of searching for files and projects. This can also be useful when you have multiple versions of a program so you can access them with ease.
